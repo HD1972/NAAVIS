@@ -50,6 +50,12 @@ html, body {
     cursor: pointer;
 }
 
+/* Make links look like regular elements - remove default link styling */
+.profile {
+    text-decoration: none;
+    color: inherit;
+}
+
 .nav:has(.profile:hover),
 .nav:has(.passport:hover),
 .nav:has(.map:hover) {
@@ -97,4 +103,379 @@ html, body {
     transform: translateY(-7px);
     box-shadow: 20px 20px 60px #bebebe
 }
-  
+
+/* Hero Heading */
+.hero-heading {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: #333333;
+    text-align: center;
+    margin: 0;
+    padding: 60px 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+}
+
+.hero-logo {
+    height: 80px;
+    width: auto;
+    vertical-align: middle;
+    object-fit: contain;
+}
+
+/* Tiles Container */
+.tiles-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 400px 0 40px 0;
+    margin-top: 40px;
+}
+
+.tile {
+    background: #e0e0e0;
+    border-radius: 30px;
+    padding: 40px;
+    min-height: 250px;
+    box-shadow: 10px 10px 30px #bebebe,
+                -20px -20px 60px #ffffff;
+    transition: 0.3s;
+    position: relative;
+}
+
+.tile-label {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    text-transform: lowercase;
+}
+
+.tile:hover {
+    transform: translateY(-5px);
+    box-shadow: 15px 15px 40px #bebebe,
+                -25px -25px 70px #ffffff;
+}
+
+.signin-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.signin-box {
+    width: 100%;
+    max-width: 450px;
+    background: #e0e0e0;
+    border-radius: 30px;
+    padding: 50px 40px;
+    box-shadow: 10px 10px 30px #bebebe,
+                -20px -20px 60px #ffffff;
+}
+
+.signin-logo {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto 40px auto;
+}
+
+.signin-form { 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+ 
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+    margin-left: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #e8e8e8;
+    box-shadow: inset 5px 5px 10px #bebebe,
+                inset -5px -5px 10px #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color: #333333;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    box-shadow: inset 3px 3px 8px #bebebe,
+                inset -3px -3px 8px #ffffff;
+    background: #f0f0f0;
+}
+
+.form-group input::placeholder {
+    color: #999999;
+}
+
+/* Password Input Wrapper */
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-input-wrapper input {
+    padding-right: 40px;
+}
+
+/* Password Error Icon (Red X) */
+.password-error-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ff0000;
+    font-size: 20px;
+    font-weight: bold;
+    display: none;
+    pointer-events: none;
+}
+
+.password-error-icon.show {
+    display: block;
+}
+
+.signin-button {
+    width: 100%;
+    padding: 10px 5px;
+    margin-top: 10px;
+    border: none;
+    background: transparent;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.signin-button:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Divider */
+.divider {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+/* Google Sign-In Button */
+.google-signin-button {
+    width: 100%;
+    padding: 10px 20px;
+    margin-top: 0;
+    border: none;
+    background: transparent;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.google-signin-button:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.back-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px 0px;
+    background: transparent;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.back-button:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.create-account-box {
+    width: 100%;
+    max-width: 450px;
+    background: #e0e0e0;
+    border-radius: 30px;
+    padding: 30px 40px;
+    margin-top: 20px;
+    box-shadow: 10px 10px 30px #bebebe,
+                -20px -20px 60px #ffffff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.create-account-box p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #333333;
+    margin: 0;
+}
+
+.create-account-link {
+    color: #333333;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.create-account-link:hover {
+    color: #ffffff;
+}
+
+/* FAQ Section */
+.content-section {
+    padding: 40px;
+    display: block;
+}
+
+.faq-section {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.faq-item {
+    margin-bottom: 30px;
+    padding: 25px;
+    background: #e8e8e8;
+    border-radius: 20px;
+    box-shadow: inset 3px 3px 8px #bebebe,
+                inset -3px -3px 8px #ffffff;
+}
+
+.faq-question {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 12px;
+}
+
+.faq-answer {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #666666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Footer */
+.footer {
+    width: 95%;
+    margin: 50px auto 20px auto;
+    padding: 40px 2.5%;
+    background: #e0e0e0;
+    border-radius: 30px;
+    box-shadow: 10px 10px 30px #bebebe,
+                -20px -20px 60px #ffffff;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 150px;
+}
+
+.footer-heading {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 16px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #666666;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #333333;
+}
+
+.footer-copyright {
+    padding-top: 20px;
+    border-top: 1px solid #d0d0d0;
+}
+
+.footer-copyright p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #999999;
+    margin: 0;
+}
